@@ -34,6 +34,14 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 
 **Note:** The recommendation system is rules-based and does not currently use a trained machine-learning model.
 
+## Project Screenshots
+
+![Login Page](screenshots/Screenshot%202026-12-18%20at%201.03.40%20AM.png)
+
+![Product Store](screenshots/Screenshot%202026-12-18%20at%201.04.17%20AM.png)
+
+![Product Catalogue](screenshots/Screenshot%202026-12-18%20at%201.05.13%20AM.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
