@@ -36,11 +36,33 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 
 ## Project Screenshots
 
-![Login Page](screenshots/Screenshot%202026-12-18%20at%201.03.40%20AM.png)
+### 1. Login Page
 
-![Product Store](screenshots/Screenshot%202026-12-18%20at%201.04.17%20AM.png)
+![Login Page](screenshots/01-login.png)
 
-![Product Catalogue](screenshots/Screenshot%202026-12-18%20at%201.05.13%20AM.png)
+### 2. Product Store
+
+![Product Store](screenshots/02-product-store.png)
+
+### 3. Product Catalogue
+
+![Product Catalogue](screenshots/03-product-catalogue.png)
+
+### 4. Shopping Cart
+
+![Shopping Cart](screenshots/04-cart.png)
+
+### 5. Checkout Page
+
+![Checkout Page](screenshots/05-checkout.png)
+
+### 6. My Orders
+
+![My Orders](screenshots/06-orders.png)
+
+### 7. Admin Dashboard
+
+![Admin Dashboard](screenshots/07-admin.png)
 
 ## Technology Stack
 
