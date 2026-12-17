@@ -5,6 +5,7 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 ## Features
 
 ### Customer Features
+
 - User registration and login using JWT authentication.
 - Browse a catalogue of approximately 1,200 demo products across 10 categories.
 - Search products and filter by category.
@@ -16,6 +17,7 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 - View personal order history and order details.
 
 ### Admin Features
+
 - Admin authentication and protected routes.
 - View and manage customer orders.
 - Update order statuses.
@@ -25,6 +27,7 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 - View product prices, stock quantities and active status.
 
 ### Recommendation System
+
 - Rules-based product recommendations.
 - Uses product categories, popularity and interaction data.
 - Provides personalized product suggestions through a recommendation API.
@@ -34,7 +37,7 @@ A full-stack e-commerce web application built as a BCA project using the MERN st
 ## Technology Stack
 
 | Layer | Technologies |
-|---|---|
+| --- | --- |
 | Frontend | React 18, Vite, JavaScript, CSS |
 | Backend | Node.js, Express.js |
 | Database | MongoDB Atlas, Mongoose |
@@ -218,9 +221,9 @@ Use Razorpay test credentials during development. Never expose the Razorpay secr
 
 ## Author
 
-**Mayank Yadav**
+### Mayank Yadav
 
-GitHub: https://github.com/Mayankydv1111
+GitHub: [Mayankydv1111](https://github.com/Mayankydv1111)
 
 ## Disclaimer
 
